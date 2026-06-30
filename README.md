@@ -24,7 +24,7 @@ SecureVault is a local desktop password manager built using Python and CustomTki
 
 ### Add Password
 
-![Add Password](screenshots/add password.png)
+![Add Password](screenshots/add-password.png)
 
 ### Password Generator
 
