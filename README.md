@@ -38,7 +38,7 @@ SecureVault is a local desktop password manager built using Python and CustomTki
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/username/SecureVault-Password-Manager.git
+   git clone https://github.com/minbot616/SecureVault-Password-Manager.git
    cd SecureVault-Password-Manager
    ```
 
